@@ -10,23 +10,13 @@
 - Data is released under a Creative Commons license. Credit: Inside Airbnb.
 
 ## Tools
-MySQL 8 (cleaning and analysis), Power BI (dashboard, DAX measures), GitHub
+MySQL , Power BI 
 
 ## Business questions
 1. Which neighbourhoods are most expensive, and do they earn better reviews?
 2. How do single-listing hosts differ from multi-listing hosts?
 3. Do licensed listings behave differently from unlicensed ones?
 4. How concentrated is revenue among hosts?
-
-## Method
-1. **Load:** imported the trimmed CSV into a staging table (`listings_raw`) and kept it untouched.
-2. **Clean:** built `listings_clean` with SQL.
-   - Converted price from text (`$97.00`) to a number.
-   - Flagged prices as `ok`, `outlier` (under 30 or over 1,500) or `missing` instead of deleting rows.
-   - Grouped hosts by listing count (Single, Small 2-5, Pro 6+).
-   - Grouped license data into Has license number, Exempt and No license.
-3. **Analyze:** SQL using `GROUP BY`, `CASE`, window functions (median price) and `NTILE`.
-4. **Visualize:** Power BI dashboard connected to MySQL, with DAX measures (`CALCULATE`, `MEDIAN`, `DIVIDE`). Dashboard totals reconcile with the SQL results.
 
 ## Key findings
 - **Prices:** De Pijp has the highest median price (about 332 EUR), then De Baarsjes - Oud-West (319) and Zuid (315). Ratings barely differ between neighbourhoods (4.75 to 4.88).
