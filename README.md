@@ -2,7 +2,7 @@
 
 **Who really controls Amsterdam's Airbnb market, and how do hosts differ on price, ratings and licensing?**
 
-<img src="dashboard%20(3).png" alt="Power BI dashboard of the Amsterdam Airbnb market" width="100%">
+<img src="dashboard%20(4).png" alt="Power BI dashboard of the Amsterdam Airbnb market" width="100%">
 
 ## Dataset
 - Source: [Inside Airbnb](https://insideairbnb.com/get-the-data/), Amsterdam listings, scraped 2026-09-17
