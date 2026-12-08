@@ -30,4 +30,5 @@ MySQL , Power BI
 - Revenue and occupancy are Inside Airbnb estimates, not actual bookings.
 - A few license numbers are obvious placeholders.
 
-Author: [Yohana Hiruy] | [linkedin.com/in/yohanahiruy]
+Author: Yohana Hiruy 
+linkedin.com/in/yohanahiruy
